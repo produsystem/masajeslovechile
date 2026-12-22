@@ -1,0 +1,25 @@
+:root {
+  --accent: #c88d6a;
+  --accent-dark: #a97150;
+  --accent-soft: rgba(200, 141, 106, 0.14);
+  --bg-soft: #f8f5f2;
+}
+body { font-family: "Plus Jakarta Sans", sans-serif; scroll-behavior: smooth; color: #2b2b2b; }
+.font-serif { font-family: "Playfair Display", serif; }
+.text-accent { color: var(--accent) !important; }
+.bg-accent-soft { background-color: var(--accent-soft); }
+.bg-soft { background-color: var(--bg-soft); }
+.tracking-wide { letter-spacing: 0.08em; }
+.btn-accent { background-color: var(--accent); border-color: var(--accent); color: #fff; transition: all 0.25s ease; }
+.btn-accent:hover { background-color: var(--accent-dark); border-color: var(--accent-dark); color: #fff; transform: translateY(-2px); }
+.transition-nav { transition: background-color 0.3s ease, box-shadow 0.3s ease; padding: 1rem 0; }
+.navbar-scrolled { background-color: rgba(20, 20, 20, 0.94); backdrop-filter: blur(8px); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15); padding: 0.65rem 0; }
+.hero-section { position: relative; min-height: 92vh; background: linear-gradient(135deg, #1b1715 0%, #3a2d26 100%); padding-top: 80px; }
+.hero-overlay { position: absolute; inset: 0; background: radial-gradient(circle at 80% 30%, rgba(200, 141, 106, 0.22), transparent 55%); z-index: 1; }
+.service-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.service-card:hover { transform: translateY(-6px); box-shadow: 0 14px 30px rgba(0, 0, 0, 0.1) !important; }
+.persona-carousel-img { width: 100%; height: 360px; object-fit: cover; cursor: pointer; }
+.icon-box { width: 46px; height: 46px; display: flex; align-items: center; justify-content: center; font-size: 1.25rem; }
+.whatsapp-float { position: fixed; right: 20px; bottom: 20px; width: 58px; height: 58px; border-radius: 50%; background-color: #25d366; color: #fff; font-size: 1.8rem; display: flex; align-items: center; justify-content: center; z-index: 1030; text-decoration: none; transition: transform 0.25s ease; }
+.whatsapp-float:hover { color: #fff; transform: scale(1.08); }
+@media (max-width: 767.98px) { .persona-carousel-img { height: 290px; } }

@@ -1,0 +1,65 @@
+{
+  "personas": [
+    {
+      "carpeta": "conny",
+      "nombre": "Conny",
+      "imagenes": [
+        "imagenes/conny/Conny-2.jpeg",
+        "imagenes/conny/Cony.jpg"
+      ]
+    },
+    {
+      "carpeta": "lia",
+      "nombre": "Lia",
+      "imagenes": [
+        "imagenes/lia/Lia-1.jpg",
+        "imagenes/lia/lia-2-400x516.jpg",
+        "imagenes/lia/lia-3-400x516.jpg",
+        "imagenes/lia/lia-4-400x516.jpg",
+        "imagenes/lia/lia-5-400x516.jpg",
+        "imagenes/lia/lia-6-400x516.jpg",
+        "imagenes/lia/Lia.jpg"
+      ]
+    },
+    {
+      "carpeta": "maria-jose",
+      "nombre": "Maria Jose",
+      "imagenes": [
+        "imagenes/maria-jose/maria-jose-1.jpg",
+        "imagenes/maria-jose/maria-jose-2.jpg",
+        "imagenes/maria-jose/maria-jose-3.jpg",
+        "imagenes/maria-jose/maria-jose-4.jpg"
+      ]
+    },
+    {
+      "carpeta": "masajes-love",
+      "nombre": "Masajes Love",
+      "imagenes": [
+        "imagenes/masajes-love/Alicia1.jpeg",
+        "imagenes/masajes-love/Dakar.jpg",
+        "imagenes/masajes-love/Gabriela.jpg",
+        "imagenes/masajes-love/mia2.png",
+        "imagenes/masajes-love/Zara.jpeg"
+      ]
+    },
+    {
+      "carpeta": "scarlett",
+      "nombre": "Scarlett",
+      "imagenes": [
+        "imagenes/scarlett/scalett1.jpg",
+        "imagenes/scarlett/scalett2.jpg",
+        "imagenes/scarlett/scalett4.jpeg",
+        "imagenes/scarlett/scarlett3.jpg",
+        "imagenes/scarlett/scarlett5.jpeg"
+      ]
+    },
+    {
+      "carpeta": "zafiro",
+      "nombre": "Zafiro",
+      "imagenes": [
+        "imagenes/zafiro/Zafiro-2-400x516.jpg",
+        "imagenes/zafiro/zafiro11.jpeg"
+      ]
+    }
+  ]
+}
